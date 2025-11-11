@@ -1,0 +1,9 @@
+LICENSE-COMMERCIAL.md
+LICENSE-MIT.txt
+README.md
+setup.py
+src/rdi_coherence_engine.egg-info/PKG-INFO
+src/rdi_coherence_engine.egg-info/SOURCES.txt
+src/rdi_coherence_engine.egg-info/dependency_links.txt
+src/rdi_coherence_engine.egg-info/requires.txt
+src/rdi_coherence_engine.egg-info/top_level.txt

@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: rdi-coherence-engine
+Version: 0.1.0
+Summary: Non-Markovian memory system with bounded variance control
+Author: Joe R. Miller
+Author-email: joemiller137@gmail.com
+Requires-Python: >=3.8
+License-File: LICENSE-COMMERCIAL.md
+License-File: LICENSE-MIT.txt
+Requires-Dist: numpy>=1.20.0
+Requires-Dist: scipy>=1.7.0
+Requires-Dist: matplotlib>=3.5.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
