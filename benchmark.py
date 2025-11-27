@@ -1,6 +1,6 @@
 """
 Test script to verify RDI Engine works correctly
-Run this to see the 26.7% success rate
+Run this to see the 43.3% success rate
 """
 
 from src.rdi_engine.core import (
